@@ -1,17 +1,18 @@
 ---
+import { withBase } from "../lib/url";
 const { sideBarActiveItemID } = Astro.props;
 const activeClass = "bg-base-300"; // For primary color replace with `active` class
 ---
 
 <ul class="menu grow shrink menu-md overflow-y-auto">
 	<li>
-		<a class="py-3 text-lg" id="home" href="/">Home</a>
+		<a class="py-3 text-lg" id="home" href={withBase("/")}>Home</a>
 	</li>
 	<li>
-		<a class="py-3 text-lg" id="projects" href="/projects">Projekte</a>
+		<a class="py-3 text-lg" id="projects" href={withBase("/projects")}>Projekte</a>
 	</li>
 	<li>
-		<a class="py-3 text-lg" id="cv" href="/cv">Lebenslauf</a>
+		<a class="py-3 text-lg" id="cv" href={withBase("/cv")}>Lebenslauf</a>
 	</li>
 	<!-- <li>
 		<a

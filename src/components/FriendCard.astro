@@ -10,6 +10,7 @@ const {
 	url,
 } = Astro.props;
 import { Image } from "astro:assets";
+import { withBase } from "../lib/url";
 ---
 
 <div
@@ -20,7 +21,7 @@ import { Image } from "astro:assets";
 			{
 				img && (
 					<Image
-						src={img}
+						src={withBase(img)}
 						width={750}
 						height={422}
 						format="png"
@@ -64,7 +65,7 @@ import { Image } from "astro:assets";
 				class="carousel-item relative w-full flex justify-center"
 			>
 				<Image
-					src={`/kartei/1.png`}
+					src={withBase(`/kartei/1.png`)}
 					width={950}
 					height={622}
 					format="png"
@@ -83,7 +84,7 @@ import { Image } from "astro:assets";
 				class="carousel-item relative w-full flex justify-center"
 			>
 				<Image
-					src={`/kartei/2.png`}
+					src={withBase(`/kartei/2.png`)}
 					width={950}
 					height={622}
 					format="png"
@@ -102,7 +103,7 @@ import { Image } from "astro:assets";
 				class="carousel-item relative w-full flex justify-center"
 			>
 				<Image
-					src={`/kartei/3.png`}
+					src={withBase(`/kartei/3.png`)}
 					width={950}
 					height={622}
 					format="png"
@@ -121,7 +122,7 @@ import { Image } from "astro:assets";
 				class="carousel-item relative w-full flex justify-center"
 			>
 				<Image
-					src={`/kartei/4.png`}
+					src={withBase(`/kartei/4.png`)}
 					width={950}
 					height={622}
 					format="png"
@@ -140,7 +141,7 @@ import { Image } from "astro:assets";
 				class="carousel-item relative w-full flex justify-center"
 			>
 				<Image
-					src={`/kartei/5.png`}
+					src={withBase(`/kartei/5.png`)}
 					width={950}
 					height={622}
 					format="png"

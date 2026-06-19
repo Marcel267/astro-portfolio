@@ -1,6 +1,7 @@
 ---
 const { title, img, desc, badge, tags, target = "_blank", id } = Astro.props;
 import { Image } from "astro:assets";
+import { withBase } from "../lib/url";
 ---
 
 <div
@@ -11,7 +12,7 @@ import { Image } from "astro:assets";
 			{
 				img && (
 					<Image
-						src={`/moroseum/1.png`}
+						src={withBase(`/moroseum/1.png`)}
 						width={750}
 						height={422}
 						format="webp"
@@ -55,7 +56,7 @@ import { Image } from "astro:assets";
 				class="carousel-item relative w-full flex justify-center"
 			>
 				<Image
-					src={`/moroseum/1.png`}
+					src={withBase(`/moroseum/1.png`)}
 					width={950}
 					height={622}
 					format="webp"
@@ -74,7 +75,7 @@ import { Image } from "astro:assets";
 				class="carousel-item relative w-full flex justify-center"
 			>
 				<Image
-					src={`/moroseum/2.png`}
+					src={withBase(`/moroseum/2.png`)}
 					width={950}
 					height={622}
 					format="webp"
@@ -93,7 +94,7 @@ import { Image } from "astro:assets";
 				class="carousel-item relative w-full flex justify-center"
 			>
 				<Image
-					src={`/moroseum/3.png`}
+					src={withBase(`/moroseum/3.png`)}
 					width={950}
 					height={622}
 					format="webp"
@@ -112,7 +113,7 @@ import { Image } from "astro:assets";
 				class="carousel-item relative w-full flex justify-center"
 			>
 				<Image
-					src={`/moroseum/4.png`}
+					src={withBase(`/moroseum/4.png`)}
 					width={950}
 					height={622}
 					format="webp"
